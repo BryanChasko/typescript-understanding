@@ -1,5 +1,7 @@
 # TS50: from spell-checker to sideline caller
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ```
 +-[ ts50 patriots edition ]----------------------------------+
 |  typescript safety nets -> agentic orchestration            |
@@ -52,15 +54,16 @@ javascript version before showing what typescript adds.
 ## the course
 
 | mod | topic | patriots example | agentic tie-in |
-| 00 start | js hello, node, npm, sandbox | `hello.js` -> `hello.ts`, NaN fumble | agents run code: sandbox first habit |
+
+| 00 start        | js hello, node, npm, sandbox                    | `hello.js` -> `hello.ts`, NaN fumble                  | agents run code: sandbox first habit               |
 | --------------- | ----------------------------------------------- | ----------------------------------------------------- | -------------------------------------------------- |
-| 01 why | types as safety net, tsc compile | `qbWins: number = "Maye"` fails before kickoff | decomposition into checkable subtasks |
-| 02 basics | primitives, inference, any vs unknown vs never | brady 2007 (-14) vs jones 2023 (-134) weighted score | typed agent state, never `any` for tool args |
-| 03 shapes | arrays, tuples, interfaces, optional + readonly | `[4, 2, "Shotgun"]` play tuple, `readonly team: "NE"` | interfaces as tool contracts |
-| 04 functions | signatures, unions, narrowing, guards | `PlayResult` union, `goatFromArgs` argv port | discriminated agent messages, guard before acting |
-| 05 architecture | literals, enums, generics, utilities | `Pick<Player,"id"\|"name">` trade target, `first<T>` | closed sets via zod enums, `Paginated<T>` wrappers |
-| 06 config | tsconfig strict, docs/releases, mcp | `getPlayerStats` zod tool, context7 docs playbook | mcp `registerTool` + `generateObject` + hitl |
-| 07 capstone | full analyst agent | scout -> stats -> coach, 4th-down gate | hitl, reflection retry, fallback, trace |
+| 01 why          | types as safety net, tsc compile                | `qbWins: number = "Maye"` fails before kickoff        | decomposition into checkable subtasks              |
+| 02 basics       | primitives, inference, any vs unknown vs never  | brady 2007 (-14) vs jones 2023 (-134) weighted score  | typed agent state, never `any` for tool args       |
+| 03 shapes       | arrays, tuples, interfaces, optional + readonly | `[4, 2, "Shotgun"]` play tuple, `readonly team: "NE"` | interfaces as tool contracts                       |
+| 04 functions    | signatures, unions, narrowing, guards           | `PlayResult` union, `goatFromArgs` argv port          | discriminated agent messages, guard before acting  |
+| 05 architecture | literals, enums, generics, utilities            | `Pick<Player,"id"\|"name">` trade target, `first<T>`  | closed sets via zod enums, `Paginated<T>` wrappers |
+| 06 config       | tsconfig strict, docs/releases, mcp             | `getPlayerStats` zod tool, context7 docs playbook     | mcp `registerTool` + `generateObject` + hitl       |
+| 07 capstone     | full analyst agent                              | scout -> stats -> coach, 4th-down gate                | hitl, reflection retry, fallback, trace            |
 
 ## why this order
 
